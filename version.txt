@@ -1,0 +1,4 @@
+version=1
+archivo=textog-1.bin
+sha256=6d17bd157cce4a02475910db7599faec3ac101d7f35c6ac15b1b7715e7f213dc
+iv=28c45d8624e095fc9146933eb3e42c9f
